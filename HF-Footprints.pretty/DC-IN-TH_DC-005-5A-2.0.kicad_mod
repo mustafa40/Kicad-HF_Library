@@ -1,0 +1,224 @@
+(footprint "DC-IN-TH_DC-005-5A-2.0"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7.9 0)
+		(layer "F.SilkS")
+		(uuid "94bc0b65-81fa-4939-921c-fd827a3e832f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "DC-005-5A-2.0"
+		(at 0 6.352 270)
+		(layer "F.Fab")
+		(uuid "5eb5ce07-ca80-4438-8668-d455db40f12a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7a0509e-cea1-466b-aa24-dd2a3e2c521d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Power input: DC jack 5.5x2.1, 24-29 V adapter, center positive. 1 = center (+29V_IN), 2 = sleeve, 3 = switch"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c248a0ef-078a-42cf-8a02-bc9c9223d603")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C381116"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8e1e89b-aeb9-4e3a-8665-e1096e491ce3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "Sofasis_RelayKit4A.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -10.45 2.15)
+		(end -2.21 2.15)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b25e0e4-2d22-46b4-9aea-74d30b6584d0")
+	)
+	(fp_line
+		(start -8.68 -6.85)
+		(end -8.68 2.15)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4abe7439-b280-4acd-98ef-7f2900e88e11")
+	)
+	(fp_line
+		(start 2.21 2.15)
+		(end 3.4 2.15)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "94004bf9-c599-4b61-bb3e-c9e19b375772")
+	)
+	(fp_line
+		(start 3.4 -6.85)
+		(end -10.45 -6.85)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a6147aa-f9e2-41ba-a4f2-4106d1c4bf5f")
+	)
+	(fp_line
+		(start 3.4 -4.61)
+		(end 3.4 -6.85)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc3422d4-a4b4-4712-8652-1427f7294e99")
+	)
+	(fp_line
+		(start 3.4 2.15)
+		(end 3.4 -0.09)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f0b5013-9245-492c-ac84-fd5a8d1cfbef")
+	)
+	(fp_circle
+		(center 3.4 -6.85)
+		(end 3.43 -6.85)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f8960b49-1f3a-400e-b6e8-257c5fc9f376")
+	)
+	(fp_line
+		(start -10.6 -6.85)
+		(end 3.4 -6.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c9f57a0-556c-47d6-8448-1ba0a99189e1")
+	)
+	(fp_line
+		(start -10.6 2.15)
+		(end -10.6 -6.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e1409b8a-1799-4aed-9565-f4c465ce2f02")
+	)
+	(fp_line
+		(start 3.4 -6.85)
+		(end 3.4 2.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a68e056c-44e7-465c-a2b1-899542a50aab")
+	)
+	(fp_line
+		(start 3.4 2.15)
+		(end -10.6 2.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9e47c96d-9807-4b81-9415-2a36effc9f00")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "f3027a3c-4fb4-45a0-85ca-03d18d47a13c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 3 -2.35 90)
+		(size 4.2 1.8)
+		(drill oval 3.5 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c7417e5a-5a74-4199-8837-b6df9fcdb214")
+	)
+	(pad "2" thru_hole oval
+		(at -2.9 -2.35 270)
+		(size 4.2 1.8)
+		(drill oval 3.5 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "52decdec-1a1c-4141-8c32-f1f9c84ba6eb")
+	)
+	(pad "3" thru_hole oval
+		(at 0 2.35)
+		(size 4.2 1.8)
+		(drill oval 3.5 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2ed08f2d-ef19-4591-9be0-6f5efa9fc9bc")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/Hemafix-3DModels/DC-005-5A-2.0.step"
+		(offset
+			(xyz -2.9 2.35 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)

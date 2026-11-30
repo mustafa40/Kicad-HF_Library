@@ -1,0 +1,284 @@
+(footprint "C1210"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.95 -2.35 180)
+		(layer "F.SilkS")
+		(uuid "6717ec08-0acc-4e7b-bdbd-77c3688af04c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "4.7uF 100V"
+		(at 0 4 180)
+		(layer "F.Fab")
+		(uuid "ae2d992b-bdc9-42a2-a0ce-73eb1154bc7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_PSA-Prosperity-Dielectrics-FS32X475K101EGG_C381466.html"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3bd43657-a31d-4125-8236-113dc8b5e7e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12c3fbb2-e424-4042-a179-f04679f15014")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part" "C381466"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5bf27d00-98bd-4e5b-b454-abec773090de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "PSA(信昌电陶)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0253371a-e05a-4e3f-88f6-aae603939b6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "FS32X475K101EGG"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "939bff53-455e-436d-8513-8a4da6a43f67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "Hemafix_Actuator_Control.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.56 1.43)
+		(end -2.56 -1.43)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cb36a295-54e2-4450-a274-2f5caa430ea5")
+	)
+	(fp_line
+		(start -2.41 -1.58)
+		(end -0.78 -1.58)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "728e7b02-0989-4a4b-9a55-13acdeb75a04")
+	)
+	(fp_line
+		(start -0.78 1.58)
+		(end -2.41 1.58)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b9b3f603-e9df-4e1f-a996-ecaf8c90a33f")
+	)
+	(fp_line
+		(start 0.78 1.58)
+		(end 2.41 1.58)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "892d13f0-6881-454a-b6c3-c19b74ea19ce")
+	)
+	(fp_line
+		(start 2.41 -1.58)
+		(end 0.78 -1.58)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f2aa66e-f39c-4c81-8ae8-1081e5690834")
+	)
+	(fp_line
+		(start 2.56 1.43)
+		(end 2.56 -1.43)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e3fb6784-d7c7-44c4-866e-d5fcf6178501")
+	)
+	(fp_arc
+		(start -2.56 -1.43)
+		(mid -2.516066 -1.536066)
+		(end -2.41 -1.58)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3375ad8d-f43a-4df1-9768-535a87c0f057")
+	)
+	(fp_arc
+		(start -2.41 1.58)
+		(mid -2.516066 1.536066)
+		(end -2.56 1.43)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90003191-4a11-4ba0-acfd-f8e250161763")
+	)
+	(fp_arc
+		(start 2.41 -1.58)
+		(mid 2.516066 -1.536066)
+		(end 2.56 -1.43)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c24400f-c55c-4cee-9b72-42aa40dd7579")
+	)
+	(fp_arc
+		(start 2.56 1.43)
+		(mid 2.516066 1.536066)
+		(end 2.41 1.58)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "44134778-a9ae-4cad-a9c2-111be7436aef")
+	)
+	(fp_circle
+		(center -1.6 1.25)
+		(end -1.57 1.25)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "09251037-85a3-47d6-86c2-7857e293537e")
+	)
+	(fp_line
+		(start -1.6 -1.25)
+		(end 1.6 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "604be8d5-cb64-4f65-9e41-1e0a051c7ebd")
+	)
+	(fp_line
+		(start -1.6 1.25)
+		(end -1.6 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "430fc6fe-015d-4102-8b00-d58ec3de4986")
+	)
+	(fp_line
+		(start 1.6 -1.25)
+		(end 1.6 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b29d7fa5-5cbf-4510-b378-7b16ea1b279a")
+	)
+	(fp_line
+		(start 1.6 1.25)
+		(end -1.6 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c6e915f1-7b6d-4b79-a066-033b10606832")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "62986364-cffc-4bfe-9da3-4b2af5e01cf5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.52 0)
+		(size 1.635 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ae8ce49a-a2a7-4138-bd7f-05e218655659")
+	)
+	(pad "2" smd rect
+		(at 1.52 0)
+		(size 1.635 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "94b41308-a0c1-4f0c-bce3-9b7b00fda45e")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/mustafa.memis/Desktop/Kicad-Hemafix_Library/Hemafix-3DModels/FS32X475K101EGG.STEP"
+		(offset
+			(xyz 0 -1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

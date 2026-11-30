@@ -1,0 +1,238 @@
+(footprint "IND-SMD_L7.3-W6.8"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0.05 270)
+		(layer "F.SilkS")
+		(uuid "eb10d730-3e46-406b-ae1c-5730df115440")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FXL0630-100-M"
+		(at 0 4 180)
+		(layer "F.Fab")
+		(uuid "723d50e7-d32f-469c-8a63-f84ec6e4bd4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://lcsc.com/product-detail/Power-Inductors_10uH-20_C167223.html"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a27360e-fc86-4fcb-ad0d-bc17b194b18f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f279245-3ad8-45fd-9283-76b1df38a018")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part" "C167223"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffbc78f0-09ac-41fd-80c5-64104ee05005")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "cjiang(长江微电)"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "37847782-504d-4e1e-a838-109200b562e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "FXL0630-100-M"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9bf11359-5d21-4d51-99b1-96ae5d4aaadd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "Hemafix_Actuator_Control.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.5 -3.3)
+		(end -3.5 -2)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a07f6e58-48b2-4f78-84a0-790f8ad86bfa")
+	)
+	(fp_line
+		(start -3.5 -3.3)
+		(end 3.5 -3.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "271ef54a-0578-471d-85a5-ba56b39bea85")
+	)
+	(fp_line
+		(start -3.5 2)
+		(end -3.5 3.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e53d5885-61d1-44d6-a823-b4a6c93ff570")
+	)
+	(fp_line
+		(start -3.5 3.3)
+		(end 3.5 3.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bed6bdcf-3577-4eca-9625-ab8bb4cfb85b")
+	)
+	(fp_line
+		(start 3.5 -3.3)
+		(end 3.5 -2)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73f8056e-85c3-44c2-8cb4-d7a41612c1e4")
+	)
+	(fp_line
+		(start 3.5 2)
+		(end 3.5 3.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b4993bb7-4ca3-48c4-ac34-d6bb8d7fb891")
+	)
+	(fp_circle
+		(center 3.62 3.4)
+		(end 3.65 3.4)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2aa71d3d-8282-405e-be2b-9f1d7f82cfc3")
+	)
+	(fp_line
+		(start -3.65 -3.4)
+		(end 3.65 -3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "765fa738-7892-41dc-bc7e-ee3471db9a6b")
+	)
+	(fp_line
+		(start -3.65 3.4)
+		(end -3.65 -3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f75746f8-fae7-4038-8bf3-9aba595e2025")
+	)
+	(fp_line
+		(start 3.65 -3.4)
+		(end 3.65 3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "378b8ed4-a9cc-41f0-a905-2e67a2e32c77")
+	)
+	(fp_line
+		(start 3.65 3.4)
+		(end -3.65 3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6445a72-dbe4-45f6-8101-e55e4f687427")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "0c8b8ae1-ea9d-4b72-a86a-26c938daa364")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3 0)
+		(size 2.35 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fe984201-9497-4197-8165-b0f313d88788")
+	)
+	(pad "2" smd rect
+		(at 3 0)
+		(size 2.35 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f43137d6-6a7b-4991-b962-151799120db5")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/mustafa.memis/Desktop/Kicad-Hemafix_Library/Hemafix-3DModels/IND_FXL0630_CMT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

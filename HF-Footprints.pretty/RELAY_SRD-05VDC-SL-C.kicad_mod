@@ -1,0 +1,374 @@
+(footprint "RELAY_SRD-05VDC-SL-C"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -6.62563 -8.83584 180)
+		(layer "F.SilkS")
+		(uuid "6143a280-3aca-4f61-8840-f134183cb95e")
+		(effects
+			(font
+				(size 1.000094 1.000094)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SRD-05VDC-SL-C"
+		(at 2.90086 8.667695 180)
+		(layer "F.Fab")
+		(uuid "974fb0c0-2d24-47b4-8c9f-7e187fe39695")
+		(effects
+			(font
+				(size 1.000307 1.000307)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5506063-3e89-4a33-90c7-99d1b89327e1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92142ba9-c1fc-4c5f-a2ff-f13cd582aaa9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "Songle Relay"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29dd732a-5fc1-40de-ac98-b451a629000c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "\n                        \n                            5V Trigger Relay Module For Arduino And Raspberry Pi 5V Trigger Relay Module For Arduino And Raspberry Pi\n                        \n"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9291ed0b-e56c-4e08-9fcd-14e0c3c918f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "NON STANDARD-5 Songle Relay"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5bd7429a-da9d-48bf-a129-558afec3c7f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bae3f5ec-79da-4733-9393-193845addacb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/SRD-05VDC-SL-C/Songle+Relay/view-part/?ref=eda"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ac7bf63-e578-4b17-84fd-bc86c6c5d788")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "IPC-7251"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca4c96e1-0dff-4b16-8c19-1d6a66296f22")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/SRD-05VDC-SL-C/Songle+Relay/view-part/?ref=snap"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3205c486-d981-40c1-be4c-968b56246efd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "SRD-05VDC-SL-C"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a29e484-ed7f-45a7-ba81-e616c02dcd59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3991584a-9274-41a9-89d6-f9342acd2752")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "SONGLE RELAY"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56db9fe5-350c-49c5-9c38-d56d678725f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "Hemafix_Actuator_Control.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.55 -7.75)
+		(end 9.55 -7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fe1b5cf6-6a72-4bc4-b52e-e08d34cd5e57")
+	)
+	(fp_line
+		(start -9.55 7.75)
+		(end -9.55 -7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5679f5e9-53e3-430d-bf90-1f2b562e0f23")
+	)
+	(fp_line
+		(start 9.55 -7.75)
+		(end 9.55 7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f906205-6802-4bec-92b8-2c28e564e6e9")
+	)
+	(fp_line
+		(start 9.55 7.75)
+		(end -9.55 7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3de7af52-e2c1-4051-97f1-2c8fe1be6ef9")
+	)
+	(fp_circle
+		(center -10.2 -6.119)
+		(end -10.1 -6.119)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e328e973-a4e7-45a6-835e-5e6fcd58e81a")
+	)
+	(fp_line
+		(start -9.8 -8)
+		(end 9.8 -8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1088e604-da8d-4884-bae5-c7c64cf95288")
+	)
+	(fp_line
+		(start -9.8 8)
+		(end -9.8 -8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "434bbdcc-34cd-4a2e-bb50-61c92eff767a")
+	)
+	(fp_line
+		(start 9.8 -8)
+		(end 9.8 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9f3e383a-23d1-4927-a794-733db43eab4c")
+	)
+	(fp_line
+		(start 9.8 8)
+		(end -9.8 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "07cb65cd-3e19-4d28-9624-251d138b5501")
+	)
+	(fp_line
+		(start -9.55 -7.75)
+		(end 9.55 -7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "59fe6157-7bdd-464c-a0aa-abc9e326ae49")
+	)
+	(fp_line
+		(start -9.55 7.75)
+		(end -9.55 -7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "873272b6-0be0-433a-a092-fe202122db6a")
+	)
+	(fp_line
+		(start 9.55 -7.75)
+		(end 9.55 7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fffa4ca2-6391-454d-91ce-1ba8bc0f5735")
+	)
+	(fp_line
+		(start 9.55 7.75)
+		(end -9.55 7.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "48242dad-f08b-4eaf-a3cc-319a9e467aea")
+	)
+	(pad "A1" thru_hole rect
+		(at -6.1 -6)
+		(size 1.98 1.98)
+		(drill 1.32)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "05e63672-7f06-47ec-8b4f-aedc69166432")
+	)
+	(pad "A2" thru_hole circle
+		(at -6.1 6)
+		(size 1.98 1.98)
+		(drill 1.32)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "763820eb-2939-4506-bd3b-09fd15eb3b72")
+	)
+	(pad "COM" thru_hole circle
+		(at -8.1 0)
+		(size 1.935 1.935)
+		(drill 1.29)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "5f7637e3-4a3d-4383-b721-27c9d4ba01c3")
+	)
+	(pad "NC" thru_hole circle
+		(at 6.1 -6)
+		(size 1.98 1.98)
+		(drill 1.32)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "5494c217-00c2-4c84-b8d5-99512435f37b")
+	)
+	(pad "NO" thru_hole circle
+		(at 6.1 6)
+		(size 1.98 1.98)
+		(drill 1.32)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "f9876525-63d6-45e4-af86-016fb29d97aa")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/mustafa.memis/Desktop/Kicad-Hemafix_Library/Hemafix-3DModels/relay_SRD-05VDC-SL-C.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
